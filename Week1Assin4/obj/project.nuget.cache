@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "uDiGxUvP0O40iOXcfTKKXBnKY76TL6XdP/42g11d40yTrGL7sPJlT71mWRuMzYawcieH6KjsnE0/YsY+/D64tA==",
+  "success": true,
+  "projectFilePath": "/home/dave/Documents/c# assino/Week1Assin4/Week1Assin4.csproj",
+  "expectedPackageFiles": [
+    "/home/dave/.nuget/packages/microsoft.netcore.app.ref/6.0.8/microsoft.netcore.app.ref.6.0.8.nupkg.sha512",
+    "/home/dave/.nuget/packages/microsoft.aspnetcore.app.ref/6.0.8/microsoft.aspnetcore.app.ref.6.0.8.nupkg.sha512",
+    "/home/dave/.nuget/packages/microsoft.netcore.app.host.linux-x64/6.0.8/microsoft.netcore.app.host.linux-x64.6.0.8.nupkg.sha512"
+  ],
+  "logs": []
+}

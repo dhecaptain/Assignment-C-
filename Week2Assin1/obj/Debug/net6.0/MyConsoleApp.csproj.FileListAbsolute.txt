@@ -1,0 +1,15 @@
+/home/dave/Documents/c# assino/MyConsoleApp/bin/Debug/net6.0/MyConsoleApp
+/home/dave/Documents/c# assino/MyConsoleApp/bin/Debug/net6.0/MyConsoleApp.deps.json
+/home/dave/Documents/c# assino/MyConsoleApp/bin/Debug/net6.0/MyConsoleApp.runtimeconfig.json
+/home/dave/Documents/c# assino/MyConsoleApp/bin/Debug/net6.0/MyConsoleApp.dll
+/home/dave/Documents/c# assino/MyConsoleApp/bin/Debug/net6.0/MyConsoleApp.pdb
+/home/dave/Documents/c# assino/MyConsoleApp/obj/Debug/net6.0/MyConsoleApp.csproj.AssemblyReference.cache
+/home/dave/Documents/c# assino/MyConsoleApp/obj/Debug/net6.0/MyConsoleApp.GeneratedMSBuildEditorConfig.editorconfig
+/home/dave/Documents/c# assino/MyConsoleApp/obj/Debug/net6.0/MyConsoleApp.AssemblyInfoInputs.cache
+/home/dave/Documents/c# assino/MyConsoleApp/obj/Debug/net6.0/MyConsoleApp.AssemblyInfo.cs
+/home/dave/Documents/c# assino/MyConsoleApp/obj/Debug/net6.0/MyConsoleApp.csproj.CoreCompileInputs.cache
+/home/dave/Documents/c# assino/MyConsoleApp/obj/Debug/net6.0/MyConsoleApp.dll
+/home/dave/Documents/c# assino/MyConsoleApp/obj/Debug/net6.0/refint/MyConsoleApp.dll
+/home/dave/Documents/c# assino/MyConsoleApp/obj/Debug/net6.0/MyConsoleApp.pdb
+/home/dave/Documents/c# assino/MyConsoleApp/obj/Debug/net6.0/MyConsoleApp.genruntimeconfig.cache
+/home/dave/Documents/c# assino/MyConsoleApp/obj/Debug/net6.0/ref/MyConsoleApp.dll
